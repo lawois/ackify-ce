@@ -12,6 +12,8 @@ jobs:
       contents: read
       security-events: write
       actions: read
+      pull-requests: read
     with:
+      private_repo: false
       enable_codeql: true
       codeql_languages: '["go","javascript-typescript"]'
